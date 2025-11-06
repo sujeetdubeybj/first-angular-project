@@ -1,0 +1,322 @@
+<!-- Stat cards row -->
+<div class="A">
+<section class="cards stats">
+  <article class="card stat">
+    <div class="card-head">
+      <h3>Heart Rate</h3>
+      <span class="badge">
+        <svg viewBox="0 0 24 24" width="18" height="18">
+          <path
+            d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 22l7.8-8.6 1-1a5.5 5.5 0 0 0 0-7.8z"
+            fill="#ef4444"
+          />
+        </svg>
+      </span>
+    </div>
+    <div class="card-value">
+      <span class="value">78</span><span class="unit">bpm</span>
+    </div>
+    <div class="card-footer">
+      <span class="status status-normal">Normal</span>
+    </div>
+  </article>
+
+  <article class="card stat">
+    <div class="card-head">
+      <h3>Steps</h3>
+      <span class="badge">
+        <svg viewBox="0 0 24 24" width="18" height="18">
+          <path d="M7 22c3-7 3-12 9-12 1 3-2 5-2 8s2 4 2 4" fill="#22c55e" />
+        </svg>
+      </span>
+    </div>
+    <div class="card-value"><span class="value">8,210</span></div>
+    <div class="card-footer"><span class="muted">+1.6k this month</span></div>
+  </article>
+
+  <article class="card stat">
+    <div class="card-head">
+      <h3>Calories Burned</h3>
+      <span class="badge">
+        <svg viewBox="0 0 24 24" width="18" height="18">
+          <path
+            d="M12 2s-2 3-2 5c0 2 2 3 2 3s2-1 2-3c0-2-2-5-2-5zm0 9c-4 0-7 3-7 6a7 7 0 0 0 14 0c0-3-3-6-7-6z"
+            fill="#f59e0b"
+          />
+        </svg>
+      </span>
+    </div>
+    <div class="card-value">
+      <span class="value">1,250</span><span class="unit">kcal</span>
+    </div>
+    <div class="card-footer"><span class="muted">Daily goal 1,800</span></div>
+  </article>
+
+  <article class="card stat">
+    <div class="card-head">
+      <h3>Sleep</h3>
+      <span class="badge">
+        <svg viewBox="0 0 24 24" width="18" height="18">
+          <path d="M3 8h18M7 8v12m10-12v12M8 3h8" fill="#60a5fa" />
+        </svg>
+      </span>
+    </div>
+    <div class="card-value"><span class="value">7h 45m</span></div>
+    <div class="card-footer">
+      <span class="status status-optimal">Optimal</span>
+    </div>
+  </article>
+</section>
+
+<!-- Two-column grid -->
+<section class="grid-2">
+  <!-- Activity Overview -->
+  <article class="panel">
+    <div class="panel-head">
+      <h3>Activity Overview</h3>
+      <div class="panel-controls">
+        <span class="pill">Weekly</span>
+        <button class="icon-btn" aria-label="More options">
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="2"
+          >
+            <path d="M5 12h14M5 6h14M5 18h14" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="chart-area compact">
+      <!-- Y axis -->
+      <div class="y-axis">
+        <span>15%</span><span>10%</span><span>5%</span><span>0%</span>
+      </div>
+      <!-- Chart -->
+      <svg
+        class="chart"
+        viewBox="0 0 600 220"
+        preserveAspectRatio="none"
+        aria-label="Weekly activity"
+      >
+        <defs>
+          <linearGradient id="areaGradient2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#22C55E" stop-opacity="0.25" />
+            <stop offset="100%" stop-color="#22C55E" stop-opacity="0.06" />
+          </linearGradient>
+        </defs>
+        <path
+          d="M0 170 
+               C 80 160, 120 150, 160 140
+               C 220 130, 260 155, 300 120
+               C 360 150, 420 110, 460 150
+               C 520 130, 560 120, 600 135
+               L 600 220 L 0 220 Z"
+          fill="url(#areaGradient2)"
+        />
+        <path
+          d="M0 170 
+               C 80 160, 120 150, 160 140
+               C 220 130, 260 155, 300 120
+               C 360 150, 420 110, 460 150
+               C 520 130, 560 120, 600 135"
+          fill="none"
+          stroke="#16a34a"
+          stroke-width="3"
+        />
+        <g fill="#16a34a">
+          <circle cx="80" cy="160" r="4" />
+          <circle cx="160" cy="140" r="4" />
+          <circle cx="240" cy="135" r="4" />
+          <circle cx="300" cy="120" r="4" />
+          <circle cx="420" cy="110" r="4" />
+          <circle cx="520" cy="130" r="4" />
+        </g>
+      </svg>
+      <!-- X axis -->
+      <div class="x-axis">
+        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span
+        ><span>Fri</span><span>Sat</span><span>Sun</span>
+      </div>
+    </div>
+  </article>
+
+  <!-- Nutrition -->
+  <article class="panel">
+    <div class="panel-head">
+      <h3>Nutrition</h3>
+      <div class="panel-controls">
+        <button class="icon-btn" aria-label="Refresh">
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            stroke="currentColor"
+            fill="none"
+            stroke-width="2"
+          >
+            <path d="M21 12a9 9 0 10-6.219 8.56M21 12h-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="nutrition-grid">
+      <!-- Calories donut -->
+      <div class="donut">
+        <svg
+          viewBox="0 0 120 120"
+          width="160"
+          height="160"
+          aria-label="Calories donut"
+        >
+          <circle cx="60" cy="60" r="52" fill="#f8fafc" />
+          <circle
+            cx="60"
+            cy="60"
+            r="46"
+            stroke="#e5e7eb"
+            stroke-width="12"
+            fill="none"
+          />
+          <!-- progress 65% -->
+          <path
+            d="M60 14
+                 A 46 46 0 1 1 25 33"
+            fill="none"
+            stroke="#f59e0b"
+            stroke-width="12"
+            stroke-linecap="round"
+          />
+          <text
+            x="60"
+            y="64"
+            text-anchor="middle"
+            font-size="20"
+            font-weight="700"
+            fill="#0f172a"
+          >
+            1850
+          </text>
+          <text
+            x="60"
+            y="80"
+            text-anchor="middle"
+            font-size="12"
+            fill="#64748b"
+          >
+            Calories
+          </text>
+        </svg>
+      </div>
+      <!-- Hydration gauge -->
+      <div class="gauge">
+        <div class="gauge-outer">
+          <div class="gauge-fill" style="width: 72%"></div>
+        </div>
+        <div class="gauge-meta">
+          <h4>Hydration</h4>
+          <p class="muted">72% hydrated</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Upcoming Appointments -->
+  <article class="panel">
+    <div class="panel-head">
+      <h3>Upcoming Appointments</h3>
+    </div>
+    <div class="list">
+      <div class="list-item">
+        <div class="list-icon green"></div>
+        <div class="list-meta">
+          <div class="list-title">Dentist — Annual Checkup</div>
+          <div class="list-sub">Dr. Sarah Lee</div>
+        </div>
+        <div class="list-right">
+          <div class="date">Nov 15, 2025</div>
+          <span class="chip success">Confirmed</span>
+        </div>
+      </div>
+      <div class="list-item">
+        <div class="list-icon blue"></div>
+        <div class="list-meta">
+          <div class="list-title">Ophthalmologist Visit</div>
+          <div class="list-sub">Dr. Arun Mehta</div>
+        </div>
+        <div class="list-right">
+          <div class="date">Nov 29, 2025</div>
+          <span class="chip info">Upcoming</span>
+        </div>
+      </div>
+      <div class="list-item">
+        <div class="list-icon purple"></div>
+        <div class="list-meta">
+          <div class="list-title">Cardiologist Follow‑up</div>
+          <div class="list-sub">Dr. Dan Brown</div>
+        </div>
+        <div class="list-right">
+          <div class="date">Dec 05, 2025</div>
+          <span class="chip warning">Reschedule</span>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Health Goals -->
+  <article class="panel">
+    <div class="panel-head">
+      <h3>Health Goals</h3>
+    </div>
+    <div class="goals">
+      <div class="goal">
+        <div class="goal-top">
+          <span class="goal-title">Daily Step</span>
+          <span class="goal-meta">8,210 / 10,000</span>
+        </div>
+        <div class="progress">
+          <div class="bar green" style="width: 82%"></div>
+        </div>
+      </div>
+      <div class="goal">
+        <div class="goal-top">
+          <span class="goal-title">Drink 2L water</span>
+          <span class="goal-meta">1.4L</span>
+        </div>
+        <div class="progress">
+          <div class="bar blue" style="width: 70%"></div>
+        </div>
+      </div>
+      <div class="goal">
+        <div class="goal-top">
+          <span class="goal-title">Meditate 15mins daily</span>
+          <span class="goal-meta">10m</span>
+        </div>
+        <div class="progress">
+          <div class="bar purple" style="width: 66%"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- Floating Help -->
+<a class="help-fab" href="#" aria-label="Help">
+  <svg
+    viewBox="0 0 24 24"
+    width="20"
+    height="20"
+    fill="none"
+    stroke="#fff"
+    stroke-width="2"
+  >
+    <path
+      d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 14v-2m0-2a2.5 2.5 0 1 0-2.5-2.5"
+    />
+  </svg>
+  <span>Help</span>
+</a>
+</div>

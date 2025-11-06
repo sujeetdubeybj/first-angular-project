@@ -1,0 +1,53 @@
+/* Container uses flex for sidebar + content */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar fixed on the left */
+app-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+}
+
+/* Content area next to sidebar */
+.content {
+  margin-left: 240px; /* Push content to the right of sidebar */
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 260px);
+  height: 120vh;
+}
+
+/* Header fixed at top inside content */
+app-header {
+  position: fixed;
+  top: 26px;
+  left: 240px; /* Align with sidebar */
+  right: 0;
+  bottom: 520px;
+  margin-bottom: -5px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+}
+
+/* Dashboard below header */
+app-dashboard {
+  margin-top: 80px; /* Push below header */
+  padding: 20px;
+  height: calc(100vh - 70px); /* Fill remaining space */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Dashboard grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
